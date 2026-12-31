@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "baileys": "^6.7.18",
+    "moment-timezone": "^0.6.0"
+  },
+  "name": "base",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "KIM IS HERE",
+  "license": "ISC",
+  "type": "commonjs"
+}
